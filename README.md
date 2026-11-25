@@ -177,6 +177,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Kira](https://kira.thiennguyen.dev/) - A native macOS desktop client for AWS that also ships with a PostgreSQL/MySQL SQL client.
 - [TarkovMapTracker](https://github.com/M4elstr0m/TarkovMapTracker) - A desktop application to watch your live in-game location on maps from Escape From Tarkov. Built using Go, Wails v3 and React!
 - [LiorUI](https://github.com/blue-idea/liorui) - Local-first AI Code Design desktop app. Describe a UI or drop a screenshot, get a runnable React / Next.js / Expo project you can edit element by element; BYOK (OpenAI, DeepSeek, Ollama).
+- [RacePulse](https://racepulse.racing/) - Free real-time telemetry overlays for sim racing in iRacing, Le Mans Ultimate, F1 25/24, Assetto Corsa, ACC and Assetto Corsa EVO, with VR widgets. Built with Wails v3 and React.
 
 ## Tutorials
 
