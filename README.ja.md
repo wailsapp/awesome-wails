@@ -148,6 +148,7 @@ Wails のエコシステムとコミュニティから厳選された最高の�
 - [Clustta](https://github.com/eaxum/clustta-client) - アート、ゲーム、VFX、アニメーション向けのオープンソースのアセット管理・バージョン管理ソフトウェア。
 - [AIRemoteWorkspace](https://github.com/MrFengJian/AIRemoteWorkspace) - 開発者向けのAI SSHワークスペース。SFTPとOps Agentを1つのクライアントに統合。
 - [lemontea](https://github.com/MikeLINGxZ/lemontea) - Wails v3で構築されたクロスプラットフォームAIデスクトップクライアント。
+- [VorPilot](https://github.com/vortilis/vorpilot) - kubectl, but with hands：キーボード操作中心の Kubernetes クライアント。macOS、Windows、Linux に対応。
 
 ### クローズド ソース
 
