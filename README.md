@@ -160,6 +160,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Clustta](https://github.com/eaxum/clustta-client) - Open source asset management and version control software for art, games, VFX and animation.
 - [AIRemoteWorkspace](https://github.com/MrFengJian/AIRemoteWorkspace) - AI SSH workspace for developer, with SFTP, Ops Agent all in one client
 - [lemontea](https://github.com/MikeLINGxZ/lemontea) - A cross-platform AI desktop client built with Wails v3.
+- [Myna](https://myna.ciranda.dev) ([source](https://github.com/ciranda-dev/myna)) - Post one video to YouTube, TikTok, Instagram, LinkedIn, Bluesky and X, each account at its own time. Private and local, built with Wails v3, Go and React, and usable from an agent through MCP and a CLI.
 
 ### Closed Source
 
