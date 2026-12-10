@@ -160,6 +160,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Clustta](https://github.com/eaxum/clustta-client) - Open source asset management and version control software for art, games, VFX and animation.
 - [AIRemoteWorkspace](https://github.com/MrFengJian/AIRemoteWorkspace) - AI SSH workspace for developer, with SFTP, Ops Agent all in one client
 - [lemontea](https://github.com/MikeLINGxZ/lemontea) - A cross-platform AI desktop client built with Wails v3.
+- [Gophershell](https://github.com/devEJesus/gophershell) - A lightweight SSH client for Linux and Windows inspired by MobaXterm: tabbed terminals, a file tree with background transfers that can follow the terminal's folder, local shell tabs, session folders, passwords in the OS keyring, and import from OpenSSH, PuTTY and MobaXterm.
 
 ### Closed Source
 
