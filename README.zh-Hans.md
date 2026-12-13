@@ -65,7 +65,7 @@
 ### 开源
 
 - [MQ Studio](https://github.com/amigoer/mq-studio) - 本地优先的消息队列桌面客户端。基于可插拔驱动统一管理 RocketMQ、RabbitMQ 和 Kafka，主题、消费组、消息与集群状态共用同一套页面，无需部署 Web 控制台。
-- [Lumin](https://github.com/wmwlwmwl/Lumin-SSH) - 轻量、高速、全平台的 SSH 客户端。基于 Go 原生并发 + 本机 WebSocket + xterm.js 提供低延迟终端，内置系统资源探针、远程文件管理器、AI 对话与 MCP 集成。
+- [LumeTerm](https://github.com/wmwlwmwl/LumeTerm) - 轻量、高速、全平台的 SSH 客户端。基于 Go 原生并发 + 本机 WebSocket + xterm.js 提供低延迟终端，内置系统资源探针、远程文件管理器、AI 对话与 MCP 集成。
 - [Linkit](https://github.com/blue-idea/linkit) - 桌面端智能知识收藏空间，支持 AI 摘要、语义搜索与云同步。
 - [uniTerm](https://github.com/ys-ll/uniterm) - 一款由自主 AI Agent 驱动的终端软件，支持 SSH/Telnet/Mosh、SFTP/FTP、RDP/VNC/SPICE、数据库、SSH 隧道和服务器监控。
 - [Klustr](https://github.com/SametKUM/klustr) - 快速轻量的 Kubernetes 桌面客户端。支持多集群聚合、基于 informer 的实时界面，内置 Helm、Argo CD、Flux CD 和 Gateway API 支持。无需在集群中安装任何组件。
@@ -146,6 +146,7 @@
   - [Ya-GUI](https://github.com/d3uceY/Ya-GUI) – 用于管理 [Ya CLI](https://github.com/d3uceY/Ya-CLI) 命令行快捷方式和别名的现代桌面应用程序。作者: [@d3uceY](https://github.com/d3uceY)
   - [Clipcat](https://github.com/d3uceY/Clipcat) – 一款由 Wails 构建的创意且时尚的 Windows 剪贴板管理器。自动记录你复制的所有内容，拥有美观的纸张风格界面和强大功能。作者: [@d3uceY](https://github.com/d3uceY)
   - [Cokpyt](https://github.com/d3uceY/Cokpyt) – 可直接访问 PyPI 的 pip 桌面 GUI。因为人生苦短，不必总用终端。[[文档](https://d3ucey.github.io/Cokpyt/)] 作者: [@d3uceY](https://github.com/d3uceY)
+  - [Vectile](https://github.com/d3uceY/vectile) – 一款本地优先的 RAG 桌面应用，可将 Obsidian 仓库、文档和代码索引到本地 SQLite 数据库，并结合向量检索与全文检索按语义查找，还可通过 MCP 提供给 AI 智能体使用。无需服务器、云服务或 API 密钥。作者: [@d3uceY](https://github.com/d3uceY)
 - [NetraX](https://github.com/jigarvarma2k20/NetraX) - 款 HTTP 流量拦截与安全分析工具包，是 Burp Suite 的开源核心替代方案。
 - [MicroFIX](https://github.com/Infinage/microfix) - 一款使用 Go 编写的现代轻量级 FIX 协议测试工具。
 - [Clustta](https://github.com/eaxum/clustta-client) - 面向艺术、游戏、视觉特效和动画领域的开源资产管理与版本控制软件。
