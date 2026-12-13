@@ -64,8 +64,9 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 
 ### Open Source
 
+- [Zeno](https://github.com/chmenegatti/zeno) - A tab-less, local-first API client: REST, GraphQL, gRPC, WebSocket and SSE, YAML collections you keep in git, encrypted secrets, a mock server and Insomnia/Postman import. Ported from Electron to Wails (97 MB → 8 MB package).
 - [MQ Studio](https://github.com/amigoer/mq-studio) - A local-first desktop client for message queues. One pluggable driver model across RocketMQ, RabbitMQ and Kafka, with topics, consumer groups, messages and cluster health in the same pages. No web console to deploy.
-- [Lumin](https://github.com/wmwlwmwl/Lumin-SSH) - A lightweight, high-performance, cross-platform SSH client built with Wails. Low-latency terminal via Go concurrency + local WebSocket + xterm.js, with system resource probe, remote file manager, AI chat and MCP integration.
+- [LumeTerm](https://github.com/wmwlwmwl/LumeTerm) - A lightweight, high-performance, cross-platform SSH client built with Wails. Low-latency terminal via Go concurrency + local WebSocket + xterm.js, with system resource probe, remote file manager, AI chat and MCP integration.
 - [Linkit](https://github.com/blue-idea/linkit) - Smart knowledge curation desktop app with AI summarization, semantic search, and cloud sync.
 - [uniTerm](https://github.com/ys-ll/uniterm) - A terminal software powered by an autonomous AI Agent, with full remote access support: SSH/Telnet/Mosh, SFTP/FTP, RDP/VNC/SPICE, database, SSH tunnel, and server monitor.
 - [Pelton](https://pelton.app) - *FOSS Email Client* with rich customizability and a focus on privacy. Built with Go, Svelte and ofc Wails.
@@ -150,6 +151,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Ya-GUI](https://github.com/d3uceY/Ya-GUI) – A modern desktop application for managing command-line shortcuts and aliases for the [Ya CLI](https://github.com/d3uceY/Ya-CLI). By [@d3uceY](https://github.com/d3uceY).
 - [Clipcat](https://github.com/d3uceY/Clipcat) – A creative and stylish clipboard manager for Windows, built with Wails. Automatically records everything you copy, with a beautiful paper-aesthetic UI and powerful features. By [@d3uceY](https://github.com/d3uceY).
 - [Cokpyt](https://github.com/d3uceY/Cokpyt) – A desktop GUI for pip with direct access to PyPI. Because life is too short for the terminal. [[Docs](https://d3ucey.github.io/Cokpyt/)] By [@d3uceY](https://github.com/d3uceY).
+- [Vectile](https://github.com/d3uceY/vectile) – A local-first RAG desktop app that indexes your Obsidian vaults, documents and code into a local SQLite database, searching by meaning with hybrid vector + full-text search and exposing it to AI agents over MCP. No server, cloud or API key. By [@d3uceY](https://github.com/d3uceY).
 - [Open Photo AI](https://github.com/vegidio/open-photo-ai) - An open source alternative to the popular photo AI editor.
 - [BeamSync](https://github.com/PranavAgarkar07/BeamSync) - A cross-platform desktop app for fast, offline peer-to-peer file transfers over LAN, with QR code sharing, drag & drop, and zero cloud dependency.
 - [NetraX](https://github.com/jigarvarma2k20/NetraX) - HTTP traffic interception and security analysis toolkit and open source core alternative to the burp suit.
@@ -160,6 +162,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Clustta](https://github.com/eaxum/clustta-client) - Open source asset management and version control software for art, games, VFX and animation.
 - [AIRemoteWorkspace](https://github.com/MrFengJian/AIRemoteWorkspace) - AI SSH workspace for developer, with SFTP, Ops Agent all in one client
 - [lemontea](https://github.com/MikeLINGxZ/lemontea) - A cross-platform AI desktop client built with Wails v3.
+- [Myna](https://myna.ciranda.dev) ([source](https://github.com/ciranda-dev/myna)) - Post one video to YouTube, TikTok, Instagram, LinkedIn, Bluesky and X, each account at its own time. Private and local, built with Wails v3, Go and React, and usable from an agent through MCP and a CLI.
 
 ### Closed Source
 
@@ -173,6 +176,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [JiveDB](https://www.jivedb.com/) - Browse, query and design across PostgreSQL, MySQL, SQLite and Redis.
 - [Kira](https://kira.thiennguyen.dev/) - A native macOS desktop client for AWS that also ships with a PostgreSQL/MySQL SQL client.
 - [TarkovMapTracker](https://github.com/M4elstr0m/TarkovMapTracker) - A desktop application to watch your live in-game location on maps from Escape From Tarkov. Built using Go, Wails v3 and React!
+- [LiorUI](https://github.com/blue-idea/liorui) - Local-first AI Code Design desktop app. Describe a UI or drop a screenshot, get a runnable React / Next.js / Expo project you can edit element by element; BYOK (OpenAI, DeepSeek, Ollama).
 - [Culma](https://culma.eu) - The collaborative knowledge base with end-to-end encryption: notes, whiteboards and PDFs, several people in one note at once.
 
 ## Tutorials
