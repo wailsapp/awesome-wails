@@ -150,6 +150,7 @@ Wails のエコシステムとコミュニティから厳選された最高の�
 - [AIRemoteWorkspace](https://github.com/MrFengJian/AIRemoteWorkspace) - 開発者向けのAI SSHワークスペース。SFTPとOps Agentを1つのクライアントに統合。
 - [lemontea](https://github.com/MikeLINGxZ/lemontea) - Wails v3で構築されたクロスプラットフォームAIデスクトップクライアント。
 - [VorPilot](https://github.com/vortilis/vorpilot) - kubectl, but with hands：キーボード操作中心の Kubernetes クライアント。macOS、Windows、Linux に対応。
+- [ViPlay](https://github.com/ctengiz/viplay) - Wails v3で構築されたクロスプラットフォームのデスクトップ動画プレーヤー。macOSではlibmpvでMKV、AVI、HEVCなどを再生し、プレイリストのサムネイル、マーカー位置での無劣化分割、コンタクトシート、再エンコードに対応。
 
 ### クローズド ソース
 
