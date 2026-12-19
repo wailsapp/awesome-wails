@@ -191,6 +191,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [RacePulse](https://racepulse.racing/) - Free real-time telemetry overlays for sim racing in iRacing, Le Mans Ultimate, F1 25/24, Assetto Corsa, ACC and Assetto Corsa EVO, with VR widgets. Built with Wails v3 and React.
 - [Culma](https://culma.eu) - The collaborative knowledge base with end-to-end encryption: notes, whiteboards and PDFs, several people in one note at once.
 - [LiorUI](https://github.com/blue-idea/liorui) - Local-first AI UI generator that turns a prompt or a screenshot into a runnable React / Next.js / Expo project, with element-to-source editing and local Git snapshots.
+- [Orb](https://orb.net) - A free, modern network experience monitoring and speed testing app built using Wails.
 
 ## Tutorials
 
