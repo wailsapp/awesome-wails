@@ -152,6 +152,7 @@
 - [AIRemoteWorkspace](https://github.com/MrFengJian/AIRemoteWorkspace) - AI SSH-рабочее пространство для разработчиков: SFTP и Ops Agent в одном клиенте.
 - [lemontea](https://github.com/MikeLINGxZ/lemontea) - Кроссплатформенный AI десктопный клиент, созданный на Wails v3.
 - [VorPilot](https://github.com/vortilis/vorpilot) - kubectl, but with hands: keyboard-driven Kubernetes-клиент для macOS, Windows и Linux.
+- [ViPlay](https://github.com/ctengiz/viplay) - Кроссплатформенный десктопный видеоплеер на Wails v3. На macOS воспроизводит MKV, AVI, HEVC и другие форматы через libmpv; миниатюры в плейлисте, разрезка по маркерам без потери качества, контактные листы и перекодирование.
 
 ### С закрытым исходным кодом
 
