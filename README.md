@@ -176,6 +176,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Larvyn](https://github.com/larvyn/larvyn) - The Laravel workbench: your Laravel apps, dev services, terminals, database and AI coding agents in one native window, for Windows, macOS and Linux. Built with Wails v3 and React.
 - [Herakleo](https://github.com/crstian19/herakleo) - A desktop IPTV player for Linux, Windows and macOS, built with Wails v3 and Svelte 5. Supports M3U playlists and Xtream Codes accounts, with a TV guide, films and series; plays in mpv or VLC.
 - [Zentro](https://github.com/ZentroIDE/Zentro) - A project-centric desktop SQL IDE for PostgreSQL, MySQL, SQL Server and SQLite, with environment-aware write guardrails, schema explorer and ERD, Git-backed script tracking, an in-app terminal and a bring-your-own-key AI assistant. Open core: GPL-3.0 core with an optional paid Pro tier. Built with Wails v2.
+- [Tetiva](https://github.com/tetiva-app/client) - Desktop API client for HTTP, gRPC, GraphQL and WebSocket. Collections, environments, history with response diff and Postman import, all stored in a local SQLite file. Works offline, no account needed.
 
 ### Closed Source
 

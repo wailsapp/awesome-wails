@@ -152,6 +152,7 @@ Wails のエコシステムとコミュニティから厳選された最高の�
 - [VorPilot](https://github.com/vortilis/vorpilot) - kubectl, but with hands：キーボード操作中心の Kubernetes クライアント。macOS、Windows、Linux に対応。
 - [ViPlay](https://github.com/ctengiz/viplay) - Wails v3で構築されたクロスプラットフォームのデスクトップ動画プレーヤー。macOSではlibmpvでMKV、AVI、HEVCなどを再生し、プレイリストのサムネイル、マーカー位置での無劣化分割、コンタクトシート、再エンコードに対応。
 - [Zentro](https://github.com/ZentroIDE/Zentro) - A project-centric desktop SQL IDE for PostgreSQL, MySQL, SQL Server and SQLite, with environment-aware write guardrails, schema explorer and ERD, Git-backed script tracking, an in-app terminal and a bring-your-own-key AI assistant. Open core: GPL-3.0 core with an optional paid Pro tier. Built with Wails v2.
+- [Tetiva](https://github.com/tetiva-app/client) - HTTP、gRPC、GraphQL、WebSocket に対応したデスクトップ API クライアント。コレクション、環境変数、レスポンス差分付きの履歴、Postman インポートに対応し、データはローカルの SQLite ファイルに保存されます。オフラインで動作し、アカウントは不要です。
 
 ### クローズド ソース
 
