@@ -169,6 +169,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Myna](https://myna.ciranda.dev) ([source](https://github.com/ciranda-dev/myna)) - Post one video to YouTube, TikTok, Instagram, LinkedIn, Bluesky and X, each account at its own time. Private and local, built with Wails v3, Go and React, and usable from an agent through MCP and a CLI.
 - [Numen](https://numen.md) ([source](https://github.com/jiva-studio/numen)) - A free, open-source desktop app for notes and learning. Notes are plain Markdown files in a local folder, with linked notes, a graph, spaced-repetition flashcards, and plugins for OCR, speech-to-text and an AI agent with an MCP server. Built with Go, Vue and Wails.
 - [Gophershell](https://github.com/devEJesus/gophershell) - A lightweight SSH client for Linux and Windows inspired by MobaXterm: tabbed terminals, a file tree with background transfers that can follow the terminal's folder, local shell tabs, session folders, passwords in the OS keyring, and import from OpenSSH, PuTTY and MobaXterm.
+- [VorPilot](https://github.com/vortilis/vorpilot) - kubectl, but with hands: a keyboard-driven Kubernetes client for macOS, Windows and Linux.
 
 ### Closed Source
 
