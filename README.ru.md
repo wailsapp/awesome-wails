@@ -153,6 +153,7 @@
 - [lemontea](https://github.com/MikeLINGxZ/lemontea) - Кроссплатформенный AI десктопный клиент, созданный на Wails v3.
 - [VorPilot](https://github.com/vortilis/vorpilot) - kubectl, but with hands: keyboard-driven Kubernetes-клиент для macOS, Windows и Linux.
 - [ViPlay](https://github.com/ctengiz/viplay) - Кроссплатформенный десктопный видеоплеер на Wails v3. На macOS воспроизводит MKV, AVI, HEVC и другие форматы через libmpv; миниатюры в плейлисте, разрезка по маркерам без потери качества, контактные листы и перекодирование.
+- [Zentro](https://github.com/ZentroIDE/Zentro) - A project-centric desktop SQL IDE for PostgreSQL, MySQL, SQL Server and SQLite, with environment-aware write guardrails, schema explorer and ERD, Git-backed script tracking, an in-app terminal and a bring-your-own-key AI assistant. Open core: GPL-3.0 core with an optional paid Pro tier. Built with Wails v2.
 
 ### С закрытым исходным кодом
 
