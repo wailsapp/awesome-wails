@@ -171,6 +171,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Gophershell](https://github.com/devEJesus/gophershell) - A lightweight SSH client for Linux and Windows inspired by MobaXterm: tabbed terminals, a file tree with background transfers that can follow the terminal's folder, local shell tabs, session folders, passwords in the OS keyring, and import from OpenSSH, PuTTY and MobaXterm.
 - [VorPilot](https://github.com/vortilis/vorpilot) - kubectl, but with hands: a keyboard-driven Kubernetes client for macOS, Windows and Linux.
 - [ViPlay](https://github.com/ctengiz/viplay) - A cross-platform desktop video player built with Wails v3. Plays MKV, AVI, HEVC and more through libmpv on macOS, with playlist thumbnails, lossless splitting at markers, contact sheets and re-encoding.
+- [CashPilot Desktop](https://github.com/GeiserX/CashPilot-Desktop) - A local-first desktop app for macOS, Windows and Linux that deploys passive-income and DePIN services in Docker or Podman and monitors their earnings and health.
 
 ### Closed Source
 
