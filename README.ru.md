@@ -155,6 +155,7 @@
 - [ViPlay](https://github.com/ctengiz/viplay) - Кроссплатформенный десктопный видеоплеер на Wails v3. На macOS воспроизводит MKV, AVI, HEVC и другие форматы через libmpv; миниатюры в плейлисте, разрезка по маркерам без потери качества, контактные листы и перекодирование.
 - [Zentro](https://github.com/ZentroIDE/Zentro) - A project-centric desktop SQL IDE for PostgreSQL, MySQL, SQL Server and SQLite, with environment-aware write guardrails, schema explorer and ERD, Git-backed script tracking, an in-app terminal and a bring-your-own-key AI assistant. Open core: GPL-3.0 core with an optional paid Pro tier. Built with Wails v2.
 - [Tetiva](https://github.com/tetiva-app/client) - Десктопный API-клиент для HTTP, gRPC, GraphQL и WebSocket. Коллекции, окружения, история с diff ответов и импорт из Postman, всё хранится в локальном файле SQLite. Работает офлайн и без аккаунта.
+- [Kosmika](https://github.com/xydojhuk/Kosmika) - Кроссплатформенное десктопное приложение для хорарной астрологии с собственным движком астрономических расчётов на Go. Работает офлайн. Создано с использованием Wails v2, React и TypeScript.
 
 ### С закрытым исходным кодом
 
