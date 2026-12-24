@@ -156,6 +156,7 @@
 - [ViPlay](https://github.com/ctengiz/viplay) - 基于 Wails v3 构建的跨平台桌面视频播放器。在 macOS 上通过 libmpv 播放 MKV、AVI、HEVC 等格式，支持播放列表缩略图、按标记无损分割、缩略图拼图和转码。
 - [Zentro](https://github.com/ZentroIDE/Zentro) - A project-centric desktop SQL IDE for PostgreSQL, MySQL, SQL Server and SQLite, with environment-aware write guardrails, schema explorer and ERD, Git-backed script tracking, an in-app terminal and a bring-your-own-key AI assistant. Open core: GPL-3.0 core with an optional paid Pro tier. Built with Wails v2.
 - [Tetiva](https://github.com/tetiva-app/client) - 支持 HTTP、gRPC、GraphQL 和 WebSocket 的桌面 API 客户端。集合、环境、带响应对比的历史记录和 Postman 导入，数据都保存在本地 SQLite 文件中。可离线使用，无需账号。
+- [Kosmika](https://github.com/xydojhuk/Kosmika) - 一款支持离线使用的跨平台卜卦占星桌面应用程序，内置使用 Go 编写的自研天文计算引擎。基于 Wails v2、React 和 TypeScript 构建。
 
 ### 闭源
 
