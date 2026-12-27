@@ -177,6 +177,8 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Herakleo](https://github.com/crstian19/herakleo) - A desktop IPTV player for Linux, Windows and macOS, built with Wails v3 and Svelte 5. Supports M3U playlists and Xtream Codes accounts, with a TV guide, films and series; plays in mpv or VLC.
 - [Zentro](https://github.com/ZentroIDE/Zentro) - A project-centric desktop SQL IDE for PostgreSQL, MySQL, SQL Server and SQLite, with environment-aware write guardrails, schema explorer and ERD, Git-backed script tracking, an in-app terminal and a bring-your-own-key AI assistant. Open core: GPL-3.0 core with an optional paid Pro tier. Built with Wails v2.
 - [Tetiva](https://github.com/tetiva-app/client) - Desktop API client for HTTP, gRPC, GraphQL and WebSocket. Collections, environments, history with response diff and Postman import, all stored in a local SQLite file. Works offline, no account needed.
+- [SVC](https://github.com/mose-x/svc) - A cross-platform SDK version manager with a GUI and a CLI of equal capability: install, switch and manage 14 SDKs (Node.js, JDK, Go, Python, Rust, .NET, PHP, Ruby, Perl, Maven, Gradle, Flutter, Android, Dart), with a shim mechanism for multi-bin SDKs, automatic PATH configuration, package-manager companions, and in-app self-update with SHA-256 verification and rollback. Built with Go, React and Wails v2.
+- [GTasks](https://github.com/mose-x/GTasks) - An unofficial Google Tasks desktop client for Windows, macOS and Linux. Embeds the real tasks.google.com UI in a native window, signs in through Google's own login pages, and covers the data plane the official Tasks API v1 cannot: stars, due times and recurrence. Built with Go and Wails v3.
 
 ### Closed Source
 
