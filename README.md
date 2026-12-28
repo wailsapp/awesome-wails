@@ -64,6 +64,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 
 ### Open Source
 
+- [AnyProfile](https://github.com/D0bby999/anyprofile) - Local-first antidetect browser, lightweight Android 12.1 VM manager, and native realtime MCP server for AI agents (macOS & Windows).
 - [Imagecaster](https://github.com/Zazza/imagecaster) - Local-first desktop studio for Stable Diffusion: describe the scene in plain language and the LLM writes the prompt, style presets carry the technical settings — an opinionated middle ground between the raw WebUI and node-graph combines. Instruction-based photo editing, multi-step pipelines, quality upscaling, and an MCP server for AI agents.
 - [Partscaster](https://github.com/Zazza/partscaster) - Turns AI-generated tracks into records that sound like a live band: swaps the instruments for real ones, generates guitar and drum performances from the song's chords, and mixes the stems the way real records are mixed. Desktop app plus an MCP server for AI agents.
 - [Zeno](https://github.com/chmenegatti/zeno) - A tab-less, local-first API client: REST, GraphQL, gRPC, WebSocket and SSE, YAML collections you keep in git, encrypted secrets, a mock server and Insomnia/Postman import. Ported from Electron to Wails (97 MB → 8 MB package).
