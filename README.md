@@ -64,6 +64,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 
 ### Open Source
 
+- [AnyProfile](https://github.com/D0bby999/anyprofile) - Local-first antidetect browser, lightweight Android 12.1 VM manager, and native realtime MCP server for AI agents (macOS & Windows).
 - [Imagecaster](https://github.com/Zazza/imagecaster) - Local-first desktop studio for Stable Diffusion: describe the scene in plain language and the LLM writes the prompt, style presets carry the technical settings — an opinionated middle ground between the raw WebUI and node-graph combines. Instruction-based photo editing, multi-step pipelines, quality upscaling, and an MCP server for AI agents.
 - [Partscaster](https://github.com/Zazza/partscaster) - Turns AI-generated tracks into records that sound like a live band: swaps the instruments for real ones, generates guitar and drum performances from the song's chords, and mixes the stems the way real records are mixed. Desktop app plus an MCP server for AI agents.
 - [Zeno](https://github.com/chmenegatti/zeno) - A tab-less, local-first API client: REST, GraphQL, gRPC, WebSocket and SSE, YAML collections you keep in git, encrypted secrets, a mock server and Insomnia/Postman import. Ported from Electron to Wails (97 MB → 8 MB package).
@@ -179,6 +180,11 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Tetiva](https://github.com/tetiva-app/client) - Desktop API client for HTTP, gRPC, GraphQL and WebSocket. Collections, environments, history with response diff and Postman import, all stored in a local SQLite file. Works offline, no account needed.
 - [SVC](https://github.com/mose-x/svc) - A cross-platform SDK version manager with a GUI and a CLI of equal capability: install, switch and manage 14 SDKs (Node.js, JDK, Go, Python, Rust, .NET, PHP, Ruby, Perl, Maven, Gradle, Flutter, Android, Dart), with a shim mechanism for multi-bin SDKs, automatic PATH configuration, package-manager companions, and in-app self-update with SHA-256 verification and rollback. Built with Go, React and Wails v2.
 - [GTasks](https://github.com/mose-x/GTasks) - An unofficial Google Tasks desktop client for Windows, macOS and Linux. Embeds the real tasks.google.com UI in a native window, signs in through Google's own login pages, and covers the data plane the official Tasks API v1 cannot: stars, due times and recurrence. Built with Go and Wails v3.
+- [Omarchy Themes for Mac](https://github.com/crueber/apple-omarchy-themes) - Menu bar app to browse, preview, and apply 900+ Omarchy themes and animated video wallpapers. Built with Go and Wails v3.
+- [Audiliberate](https://github.com/crueber/audiliberate) - Desktop app and CLI that turns an Audible library into one tagged, chaptered, lossless M4B per book. Built with Go and Wails v3.
+- [Downright](https://github.com/crueber/downright) - Snappy, strictly offline Markdown viewer and editor for macOS, Windows, and Linux, with split view and a CLI. Built with Go, Wails v3, Svelte 5, and CodeMirror 6.
+- [Cuimhne](https://github.com/crueber/cuimhne) - Local-first encrypted desktop app to explore, search, and archive Signal chat history offline. Built with Go, Wails v2, SQLCipher, and FTS5.
+- [SwitchDesk](https://github.com/jaba0x/SwitchDesk) - Desktop app for Aruba AOS-CX, AOS-S/ProCurve and Instant On switches on macOS and Windows: a problems dashboard, VLAN changes with every command shown before it is sent, an LLDP/CDP network map, ACL checks, config backups and firmware updates, all over SSH.
 
 ### Closed Source
 
