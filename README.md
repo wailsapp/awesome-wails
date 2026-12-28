@@ -185,6 +185,7 @@ A curated collection of the best stuff from the Wails ecosystem and community.
 - [Downright](https://github.com/crueber/downright) - Snappy, strictly offline Markdown viewer and editor for macOS, Windows, and Linux, with split view and a CLI. Built with Go, Wails v3, Svelte 5, and CodeMirror 6.
 - [Cuimhne](https://github.com/crueber/cuimhne) - Local-first encrypted desktop app to explore, search, and archive Signal chat history offline. Built with Go, Wails v2, SQLCipher, and FTS5.
 - [SwitchDesk](https://github.com/jaba0x/SwitchDesk) - Desktop app for Aruba AOS-CX, AOS-S/ProCurve and Instant On switches on macOS and Windows: a problems dashboard, VLAN changes with every command shown before it is sent, an LLDP/CDP network map, ACL checks, config backups and firmware updates, all over SSH.
+- [Gitika](https://github.com/pantafive/gitika) - A macOS menu bar app for GitHub and GitLab notifications, built with Wails v3 and Svelte 5. It also wakes Claude Code and Codex on reviews and failed checks of their GitHub pull requests.
 
 ### Closed Source
 
